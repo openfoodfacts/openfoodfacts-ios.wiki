@@ -10,3 +10,4 @@ All characters presented on the screen should use the ... fonts. These fonts can
 ### Colors
 From IOS 13 onwards the app needs to support dark mode. This implies that the following settings should be followed:
 * defaults - always use the defaults. Sometimes these will not work well, due to the implementation used in the app.
+* systemBackground - sometimes the default value translates to .clear. In that case one should use .systemBackground.
