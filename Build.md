@@ -11,3 +11,6 @@ Every upload to iTunesConnect requires a new build number. We just increase the 
 
 ## Swift
 App version 3+ uses Swift version 5.1.
+
+## Carthage
+The app uses many frameworks created and build by others. See the ReadMe for instructions. 
