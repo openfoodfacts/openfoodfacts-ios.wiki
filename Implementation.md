@@ -2,4 +2,11 @@ previous page: [Home](Home)
 
 
 ## Interface
-The interface is build with the Storyboard, individual XIB-files and arranged within the viewControllers.
+The interface is build with the Storyboard, individual XIB-files and arranged within the viewControllers. Some considerations for implementing these.
+
+### Fonts
+All characters presented on the screen should use the ... fonts. These fonts can then be scaled appropriately by the system for accessibility purposes.
+
+### Colors
+From IOS 13 onwards the app needs to support dark mode. This implies that the following settings should be followed:
+* defaults - always use the defaults. Sometimes these will not work well, due to the implementation used in the app.
