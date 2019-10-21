@@ -17,3 +17,8 @@ The app uses many frameworks created and build by others. See the ReadMe for ins
 
 ## Build errors
 Some [build errors](Build_Errors) we suffered, so you do not have to suffer as well.
+
+## README.md
+Xcode can display formatted Markdown files. If the project README.md shows Markdown markup rather than pretty formatting, make sure your project folder (`OpenFoodFacts.xcodeproj`) contains .xcodesamplecode.plist. If not (although it should, since this file is included in the repository), open a Terminal window, `cd` into your `OpenFoodFacts.xcodeproj` and `touch .xcodesamplecode.plist`.
+
+If you see README.md in your Xcode project, but it does not display at all, it's possible it is not linked to the correct version of the README. Resolve this by looking at the file’s location shown in the Inspector panel on the far right (you may need to use the button at the top of the window to display this panel if it’s not currently showing). Choose the small gray file folder icon below the Location dropdown and reset the file location to the README.md that’s in the top level of your local clone of the openfoodfacts-ios repository.  
