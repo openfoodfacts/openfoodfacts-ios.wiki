@@ -12,3 +12,14 @@ This [section](Implementation) describes some implementation issues.
 This [section](Build) describes the settings for the building of the application, as well as some help for issues that might arise during the build.
 
 ## Test
+
+## Release checklist
+- [ ] Screenshots
+- [ ] Changelogs
+- [ ] Bugs
+- [ ] Check it works in all languages on display (check with pt_BR)
+- [ ] Check it works in all languages on product addition (check with pt_BR) (notloggedin)
+- [ ] Check it works in all languages on product addition (check with pt_BR) (loggedin)
+- [ ] Check allergen alert works well
+- [ ] Check history deletion works well
+- [ ] Check what happens if the server crashes
